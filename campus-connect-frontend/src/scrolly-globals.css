@@ -1,0 +1,30 @@
+/* Add this to your existing CSS or create if new */
+:root {
+    --bg-primary: #09090B;
+    --bg-secondary: #11151C;
+    --bg-surface: #161B22;
+
+    --text-primary: #F5F1E8;
+    --text-secondary: #A8B0BE;
+
+    --accent-gold: #FFFFFF;
+    --glow-warm: rgba(198, 161, 91, 0.15);
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overscroll-behavior: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+canvas {
+    display: block;
+}
